@@ -53,7 +53,6 @@ app.use(
       
       // Add default known origins to prevent lockouts
       allowedOrigins.push('http://localhost:5174');
-      allowedOrigins.push('https://webhookhub-rho.vercel.app');
 
       if (allowedOrigins.includes(origin)) {
         callback(null, true);

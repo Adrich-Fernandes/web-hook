@@ -11,7 +11,8 @@ if (process.env.REDIS_URL) {
   connection = new Redis(process.env.REDIS_URL, options);
 } else {
   const host = process.env.REDIS_HOST || '127.0.0.1';
-  const useTls = host !== '127.0.0.1' && host !== 'localhost';
+  const isPrivate = host.startsWith('172.') || host.startsWith('192.168.') || host.startsWith('10.') || host.startsWith('127.');
+  const useTls = host !== '127.0.0.1' && host !== 'localhost' && !isPrivate && process.env.REDIS_USE_TLS !== 'false';
   
   connection = new Redis({
     host,

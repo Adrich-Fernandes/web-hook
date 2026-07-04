@@ -1,39 +1,103 @@
-# Dependencies
+# Node / package manager dependencies
 node_modules/
+jspm_packages/
+web_modules/
+.npm
+.yarn-integrity
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+npm-debug.log*
+lerna-debug.log*
 
-# Environment files
+# Environment files and secrets
 .env
-.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+# Keep example files
+!.env.example
+!.env.template
 
-# Logs
+# Logs and runtime files
 logs/
 *.log
-npm-debug.log*
+*.pid
+*.seed
+*.pid.lock
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
-# Build
+# Build outputs
 dist/
+dist-ssr/
 build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.vercel/
+/.server/
+/.client/
 
-# OS files
-.DS_Store
-Thumbs.db
+# Cache directories
+.cache/
+.eslintcache
+.prettiercache
+.stylelintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.node_repl_history
+.sass-cache/
 
-# IDE
-.vscode/
-.idea/
-
-# Prisma
-prisma/dev.db
-
-# Coverage
+# Testing and Coverage
 coverage/
+*.lcov
+.nyc_output/
+.playwright/
+playwright-report/
+test-results/
+cypress/videos/
+cypress/screenshots/
 
-# Generated files
-generated/
+# Database files
+prisma/dev.db
+prisma/dev.db-journal
+*.db
+*.sqlite
 
-# Uploads
-uploads/
+# IDEs and Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.workspace/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
 
 # Temporary files
 tmp/
-temp/
+temp/
