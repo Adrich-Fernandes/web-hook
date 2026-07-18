@@ -1,4 +1,4 @@
-# WebhookHub
+# Web-hook
 
 A self-hosted webhook delivery platform — like a reliable courier service for
 apps talking to each other. When one system needs to tell another "this just
